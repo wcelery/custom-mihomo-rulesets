@@ -1,2 +1,3 @@
-- DOMAIN,deadorbit.net
-- DOMAIN,gravityshavings.net
+payload:
+ - DOMAIN,deadorbit.net
+ - DOMAIN,gravityshavings.net
